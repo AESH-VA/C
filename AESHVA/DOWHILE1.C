@@ -1,0 +1,17 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+	{
+	int i;
+	clrscr();
+	i=1;
+	do
+	{
+		printf("%d",i);
+		i++;
+		printf
+		("\n");
+	}
+	while(i<=10);
+	getch();
+	}
